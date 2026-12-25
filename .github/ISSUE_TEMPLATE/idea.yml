@@ -1,0 +1,30 @@
+name: Idea
+description: Suggest something for Dambitious.
+title: "[Idea] "
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you like to see?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why?
+      description: What would it add to your game, or what problem would it solve?
+  - type: dropdown
+    id: era
+    attributes:
+      label: Era it fits
+      options:
+        - Founding
+        - Steam
+        - Electric
+        - Industrial
+        - Silicon
+        - Space
+        - After the launch
+        - Anywhere / not sure

@@ -1,0 +1,45 @@
+name: Balance or feedback
+description: Something feels too slow, too fast, too costly or confusing.
+title: "[Feedback] "
+labels: ["balance", "needs-triage"]
+body:
+  - type: dropdown
+    id: era
+    attributes:
+      label: Era
+      options:
+        - Founding
+        - Steam
+        - Electric
+        - Industrial
+        - Silicon
+        - Space
+        - After the launch
+        - The whole climb
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: What felt off?
+      description: What were you trying to do, and what got in the way? For example, "The Steam Era dragged because I never had enough Bricks".
+    validations:
+      required: true
+  - type: dropdown
+    id: difficulty
+    attributes:
+      label: Difficulty
+      options:
+        - Easy
+        - Normal
+        - Hard
+        - Custom
+  - type: input
+    id: map
+    attributes:
+      label: Map
+      description: The map's name and size, if you remember.
+  - type: input
+    id: mod-version
+    attributes:
+      label: Dambitious version

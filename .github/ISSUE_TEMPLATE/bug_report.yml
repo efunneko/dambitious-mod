@@ -1,0 +1,84 @@
+name: Bug report
+description: Something in Dambitious is broken or doesn't work as it should.
+title: "[Bug] "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please check the open issues first in case it's already known. One problem per issue.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Describe the problem, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What you did, in order, so someone else can do the same.
+      placeholder: |
+        1. Build a ...
+        2. Connect it to ...
+        3. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: era
+    attributes:
+      label: Era
+      description: Which era was your colony in?
+      options:
+        - Founding
+        - Steam
+        - Electric
+        - Industrial
+        - Silicon
+        - Space
+        - After the launch
+        - Not sure / not era-related
+    validations:
+      required: true
+  - type: input
+    id: game-version
+    attributes:
+      label: Timberborn version
+      description: Shown at the bottom of the main menu.
+      placeholder: e.g. 1.1.2.9
+    validations:
+      required: true
+  - type: input
+    id: mod-version
+    attributes:
+      label: Dambitious version
+      description: Shown in the game's Mod Manager.
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - macOS
+        - Linux / Steam Deck
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods
+      description: Any other mods you have enabled, besides Harmony.
+  - type: textarea
+    id: files
+    attributes:
+      label: Log, save and screenshots
+      description: |
+        Drag files here. Close the game first, then attach `Player.log`:
+        - Windows: `%USERPROFILE%\AppData\LocalLow\Mechanistry\Timberborn\Player.log`
+        - macOS: `~/Library/Logs/Mechanistry/Timberborn/Player.log`
+
+        If it happens in a save, zip the `.timber` file from `Documents/Timberborn/Saves/<settlement>/` and attach it.
+        Check the log for anything personal (such as your user name) before posting.
