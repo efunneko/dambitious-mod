@@ -32,6 +32,8 @@ Everything you need is in the game. Open the **Technolodge** from its button on 
 - **[Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=3284904751)** 2.4.1 or later, installed and enabled. On mod.io it's called "Harmony for Timberborn".
 - **A new game as the Dambitians,** chosen on the new-game screen. A colony already in progress can't adopt the mod.
 
+**Highly recommended: [More More More Performance! (T3MP)](https://mod.io/g/timberborn/m/more-more-more-performance-t3mp).** A Dambitious colony grows large, with many buildings, pipes and beavers, and T3MP keeps the game running smoothly as it does.
+
 Folktails and Iron Teeth games aren't touched: they play as vanilla with Dambitious installed.
 
 **A Dambitians save needs the mod to load.** During the beta, an update may occasionally need a save converted, or may not load an older save. Saves will be kept working from the first release on.
