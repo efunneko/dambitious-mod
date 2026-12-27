@@ -25,10 +25,11 @@ It's a long climb. The first full playthrough, on Hard Mode, took about 3,000 ga
 
 | | |
 |---|---|
-| ![A colony below its concrete dam](screenshots/01-colony-and-dam.jpg)<br>*A colony grows below its concrete dam.* | ![Steam Era industry along a canal](screenshots/02-steam-industry.jpg)<br>*Steam Era industry along a canal.* |
-| ![A later-era district with a suspension bridge](screenshots/03-later-district.jpg)<br>*A later-era district, with a suspension bridge and power lines.* | ![Wind turbines on the high ground](screenshots/04-wind-power.jpg)<br>*Wind turbines on the high ground.* |
-| ![A concrete dam with its pipes](screenshots/05-concrete-dam.jpg)<br>*A concrete dam and its pipes.* | ![The Technolodge tech tree](screenshots/06-technolodge.jpg)<br>*The Technolodge: the tech tree, era by era.* |
-| ![The keeper's journal](screenshots/07-keepers-journal.jpg)<br>*The keeper's journal: a chapter for each era.* | ![A building's reference page](screenshots/08-building-reference.jpg)<br>*A reference page for every building.* |
+| ![A colony below its concrete dam](screenshots/01-colony-and-dam.jpg)<br>*A colony grows below its concrete dam.* | ![The rocket on its pad at night, engines lit](screenshots/09-launch.jpg)<br>*The launch: smoke billows from the pad as the engines fire.* |
+| ![Steam Era industry along a canal](screenshots/02-steam-industry.jpg)<br>*Steam Era industry along a canal.* | ![A later-era district with a suspension bridge](screenshots/03-later-district.jpg)<br>*A later-era district, with a suspension bridge and power lines.* |
+| ![Wind turbines on the high ground](screenshots/04-wind-power.jpg)<br>*Wind turbines on the high ground.* | ![A concrete dam with its pipes](screenshots/05-concrete-dam.jpg)<br>*A concrete dam and its pipes.* |
+| ![The Technolodge tech tree](screenshots/06-technolodge.jpg)<br>*The Technolodge: the tech tree, era by era.* | ![The keeper's journal](screenshots/07-keepers-journal.jpg)<br>*The keeper's journal: a chapter for each era.* |
+| ![A building's reference page](screenshots/08-building-reference.jpg)<br>*A reference page for every building.* |  |
 
 ## Learning the mod: the in-game Guide
 
