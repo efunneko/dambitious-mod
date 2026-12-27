@@ -8,6 +8,8 @@ Dambitious adds a faction of its own, **the Dambitians**. They build on Folktail
 
 > **Beta.** Dambitious is being tested before its first release. Expect rough edges, and please [report them](#reporting-a-problem).
 
+**Get it:** [Dambitious (Beta) on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863718648) (unlisted during the beta).
+
 ## What it adds
 
 - **The Technolodge:** a tech tree where you spend science to unlock buildings, era by era.
@@ -42,7 +44,7 @@ Folktails and Iron Teeth games aren't touched: they play as vanilla with Dambiti
 
 [Open an issue](../../issues/new/choose). Pick **Bug report**, **Balance or feedback**, or **Idea**, and fill in the form. [CONTRIBUTING.md](CONTRIBUTING.md) explains what helps and what happens next.
 
-For a quick question or a chat, use the Dambitious thread on the official Timberborn Discord.
+For a quick question or a chat, find the Dambitious post in the **#mod-users** channel of the official Timberborn Discord.
 
 ## Licence
 
