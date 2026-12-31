@@ -6,7 +6,7 @@
 
 Dambitious adds a faction of its own, **the Dambitians**. They build on Folktails, then keep climbing: through Steam, Electric, Industrial and Silicon, all the way to sending **Beavernauts** to space.
 
-> **Open beta.** Dambitious is still being tested before its 1.0 release. Expect rough edges, and please [report them](#reporting-a-problem).
+Dambitious is complete, from the first water wheel to the launch, and gets regular updates. If something breaks or feels off, please [report it](#reporting-a-problem).
 
 **Get it:** on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863718648) or on [mod.io](https://mod.io/g/timberborn/m/dambitious).
 
@@ -48,7 +48,7 @@ Everything you need is in the game. Open the **Technolodge** from its button on 
 
 Folktails and Iron Teeth games aren't touched: they play as vanilla with Dambitious installed.
 
-**A Dambitians save needs the mod to load.** During the beta, an update may occasionally need a save converted, or may not load an older save. Saves will be kept working from the 1.0 release on.
+**A Dambitians save needs the mod to load.** Updates are tested with older saves, but keep a backup of any colony you'd hate to lose.
 
 ## Reporting a problem
 
